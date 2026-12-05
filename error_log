@@ -1,0 +1,28 @@
+[05-Nov-2026 08:11:42 Africa/Lagos] PHP Fatal error:  Uncaught Error: Call to undefined function mb_internal_encoding() in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/bootstrap.php:45
+Stack trace:
+#0 /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/index.php(4): require()
+#1 {main}
+  thrown in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/bootstrap.php on line 45
+[05-Nov-2026 08:11:49 Africa/Lagos] PHP Fatal error:  Uncaught Error: Call to undefined function mb_internal_encoding() in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/bootstrap.php:45
+Stack trace:
+#0 /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/index.php(4): require()
+#1 {main}
+  thrown in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/bootstrap.php on line 45
+[05-Nov-2026 08:22:16 Africa/Lagos] PHP Fatal error:  Uncaught Error: Call to undefined function mb_internal_encoding() in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/bootstrap.php:45
+Stack trace:
+#0 /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/index.php(4): require()
+#1 {main}
+  thrown in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/bootstrap.php on line 45
+[05-Nov-2026 08:22:24 Africa/Lagos] PHP Fatal error:  Uncaught Error: Call to undefined function mb_internal_encoding() in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/bootstrap.php:45
+Stack trace:
+#0 /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/index.php(4): require()
+#1 {main}
+  thrown in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/bootstrap.php on line 45
+[05-Nov-2026 08:22:28 Africa/Lagos] PHP Fatal error:  Uncaught Error: Call to undefined function mb_internal_encoding() in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/bootstrap.php:45
+Stack trace:
+#0 /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/index.php(4): require()
+#1 {main}
+  thrown in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/bootstrap.php on line 45
+[05-Nov-2026 09:47:50 Africa/Lagos] [BayDiuz] PDOException: SQLSTATE[HY000]: General error: 1615 Prepared statement needs to be re-prepared in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/functions.php:37
+[05-Nov-2026 09:47:50 Africa/Lagos] [BayDiuz] PDOException: SQLSTATE[HY000]: General error: 1615 Prepared statement needs to be re-prepared in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/functions.php:37
+[05-Nov-2026 09:49:18 Africa/Lagos] [BayDiuz] PDOException: SQLSTATE[HY000]: General error: 1615 Prepared statement needs to be re-prepared in /home1/evacoso1/public_html/baydiuz.evacosolutions.com.ng/includes/functions.php:37

@@ -1,0 +1,10 @@
+# Use CloudLinux PHP 8.2 (with gd, fileinfo, mbstring) for this site
+<IfModule mime_module>
+  AddHandler application/x-httpd-alt-php82___lsphp .php .php8 .phtml
+</IfModule>
+
+
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# This domain inherits the “PHP” package.
+# php -- END cPanel-generated handler, do not edit

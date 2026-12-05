@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /install/
+Disallow: /includes/
+Disallow: /api.php
+Disallow: /inquiry.php
+
+Sitemap: https://baydiuz.evacosolutions.com.ng/sitemap.xml
